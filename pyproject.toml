@@ -28,7 +28,7 @@ dependencies = [
     "librosa",
     "ml-collections",
     "absl-py",
-    "gradio",
+    "gradio==5.35.0",
     "av",
     "aiortc",
     "huggingface_hub",
